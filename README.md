@@ -209,6 +209,45 @@ ReactMemo/
 
 ---
 
+## 環境構築（初回セットアップ）
+
+### 必要なインストール
+
+| ツール | 用途 | 確認コマンド | 推奨バージョン |
+|---|---|---|---|
+| Git | clone / push | `git --version` | 2.x 以上 |
+| Node.js | React の実行 | `node --version` | 18 以上（LTS推奨） |
+| npm | パッケージ管理（Node に同梱） | `npm --version` | 9 以上 |
+| Java JDK | Spring Boot の実行 | `java -version` | 17 以上 |
+| Maven | Spring Boot のビルド | `mvn -v` | 3.8 以上 |
+
+> **フロントエンドのみ試す場合** は Git + Node.js + npm の3つだけで動作します。  
+> バックエンド未接続でも画面はローカルダミーデータ（50件）で動きます。
+
+### ダウンロード先
+
+- Git : https://git-scm.com/
+- Node.js : https://nodejs.org/  （LTS 版を推奨）
+- Java JDK : https://adoptium.net/  （Temurin 17 推奨）
+- Maven : https://maven.apache.org/download.cgi
+
+### clone からの手順
+
+```bash
+# 1. リポジトリを取得
+git clone https://github.com/hiroki-K0517/ReactMemo260705.git
+cd ReactMemo260705
+
+# 2. フロントエンドの依存パッケージをインストール（初回のみ）
+cd frontend
+npm install
+cd ..
+```
+
+インストール後は下記「起動方法」のバッチをダブルクリックするだけで動きます。
+
+---
+
 ## 起動方法
 
 ### フロントエンドのみ（バックエンド不要・ローカルダミーデータで動作）
